@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PC Lab 3D: Kendi Sistemini Kur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>PC Lab 3D</h1><div class='tabs' role='tablist'><button role='tab' data-t='d' aria-selected='true'>Masaüstü</button><button role='tab' data-t='l' aria-selected='false'>Laptop</button></div><button id="th" role="switch" aria-checked="true">Koyu tema<i></i></button></header>
+<main>
+<nav id="cats" aria-label="Parça kategorileri"></nav>
+<section id="stage"><canvas id="c" aria-label="Dönen 3B anakart"></canvas><div id="hint">Anakart yavaşça döner. Soldaki listeden ya da doğrudan görselden bir parça seç.</div><button id="go" disabled></button></section>
+<aside id="info" aria-live="polite"></aside>
+</main>
+<div id="res" hidden><div id="rb" role="dialog" aria-modal="true" aria-label="Sistem analizi"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
